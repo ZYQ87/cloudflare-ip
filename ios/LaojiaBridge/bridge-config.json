@@ -1,0 +1,1 @@
+{"nas":{"name":"NAS直连","remotePort":15555,"serverAddr":"nas.yuanqiao.xyz","serverPort":17000,"token":"PLACEHOLDER_INJECT_AFTER_BUILD"},"osaka":{"name":"大阪跳板","remotePort":15555,"serverAddr":"64.110.113.10","serverPort":17000,"token":"PLACEHOLDER_INJECT_AFTER_BUILD"}}
