@@ -5,13 +5,13 @@ go: downloading golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
 go: downloading golang.org/x/tools v0.54.0
 go: downloading github.com/fatedier/frp v0.65.0
 go: downloading github.com/fatedier/golib v0.5.1
-go: downloading github.com/quic-go/quic-go v0.53.0
 go: downloading github.com/hashicorp/yamux v0.1.1
+go: downloading github.com/quic-go/quic-go v0.53.0
 go: downloading github.com/samber/lo v1.47.0
 go: downloading golang.org/x/sync v0.25.0
 go: downloading golang.org/x/tools/go/packages/packagestest v0.1.1-deprecated
-go: downloading github.com/google/go-cmp v0.7.0
 go: downloading github.com/stretchr/testify v1.10.0
+go: downloading github.com/google/go-cmp v0.7.0
 go: downloading golang.org/x/time v0.5.0
 go: downloading github.com/coreos/go-oidc/v3 v3.14.1
 go: downloading golang.org/x/oauth2 v0.28.0
@@ -47,16 +47,16 @@ go: downloading github.com/templexxx/xorsimd v0.4.3
 go: downloading github.com/tjfoc/gmsm v1.4.1
 go: downloading github.com/xtaci/lossyconn v0.0.0-20200209145036-adba10fffc37
 go: downloading github.com/vishvananda/netns v0.0.4
-go: downloading github.com/davecgh/go-spew v1.1.1
-go: downloading github.com/pmezard/go-difflib v1.0.0
 go: downloading golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2
 go: downloading gvisor.dev/gvisor v0.0.0-20230927004350-cbd86285d259
+go: downloading github.com/davecgh/go-spew v1.1.1
+go: downloading github.com/pmezard/go-difflib v1.0.0
 go: downloading github.com/pion/dtls/v2 v2.2.7
 go: downloading github.com/pion/transport/v3 v3.0.1
 go: downloading sigs.k8s.io/json v0.0.0-20221116044647-bc3834ca7abd
 go: downloading gopkg.in/yaml.v2 v2.4.0
-go: downloading github.com/klauspost/cpuid/v2 v2.2.6
 go: downloading github.com/templexxx/cpu v0.1.1
+go: downloading github.com/klauspost/cpuid/v2 v2.2.6
 go: downloading gopkg.in/yaml.v3 v3.0.1
 go: downloading github.com/pion/logging v0.2.2
 go: downloading github.com/pion/transport/v2 v2.2.1
@@ -66,11 +66,11 @@ go: downloading github.com/kr/text v0.2.0
 go: downloading github.com/rogpeppe/go-internal v1.10.0
 go: downloading github.com/google/btree v1.0.1
 total 8
-drwxr-xr-x  5 runner  staff   160 Dec 20 21:19 .
-drwxr-xr-x  3 runner  staff    96 Dec 20 21:19 ..
--rw-r--r--  1 runner  staff  1178 Dec 20 21:19 Info.plist
-drwxr-xr-x  3 runner  staff    96 Dec 20 21:19 ios-arm64
-drwxr-xr-x  3 runner  staff    96 Dec 20 21:19 ios-arm64_x86_64-simulator
+drwxr-xr-x  5 runner  staff   160 Dec 20 21:23 .
+drwxr-xr-x  3 runner  staff    96 Dec 20 21:23 ..
+-rw-r--r--  1 runner  staff  1178 Dec 20 21:23 Info.plist
+drwxr-xr-x  3 runner  staff    96 Dec 20 21:23 ios-arm64
+drwxr-xr-x  3 runner  staff    96 Dec 20 21:23 ios-arm64_x86_64-simulator
 [32m==>[0m [1mDownloading bottle manifests[0m
 ✔︎ Bottle Manifest xcodegen (2.49.1)
 [32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
@@ -92,7 +92,7 @@ Build settings from command line:
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
 { platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
-{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:4d2cdbb7c01203a8c97a40f0fb1623c326e76b35, name:My Mac }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:0d37a40b4637f90945564e2b82f6dc17d5358ff9, name:My Mac }
 { platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
 note: Using codesigning identity override: 
 ComputePackagePrebuildTargetDependencyGraph
@@ -120,27 +120,27 @@ ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 98a9d8b9e23f0ea60d23ba6796e9d56f
-Build description path: /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/XCBuildData/98a9d8b9e23f0ea60d23ba6796e9d56f.xcbuilddata
-CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products
-    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
-    builtin-create-build-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products
-
+Build description signature: 5307dd7ac60a816666c916ea5178dffd
+Build description path: /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/XCBuildData/5307dd7ac60a816666c916ea5178dffd.xcbuilddata
 ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
+    builtin-create-build-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products
 
 CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
     builtin-create-build-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex
 
-CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos
-    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
-    builtin-create-build-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos
-
 WriteAuxiliaryFile /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge-f0741e053e4c576217176c75231718d2-VFS-iphoneos/all-product-headers.yaml
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
     write-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge-f0741e053e4c576217176c75231718d2-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
+    builtin-create-build-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos
 
 CreateBuildDirectory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge.xcodeproj
@@ -218,15 +218,15 @@ SwiftDriver LaojiaBridge normal arm64 com.apple.xcode.tools.swift.compiler (in t
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
     builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LaojiaBridge -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-generated-files.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-own-target-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-project-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-Swift.h -working-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios -no-emit-module-separately-wmo
 
+SwiftDriver\ Compilation LaojiaBridge normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LaojiaBridge -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-generated-files.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-own-target-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-project-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-Swift.h -working-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios -no-emit-module-separately-wmo
+
 SwiftCompile normal arm64 Compiling\ BridgeConfig.swift,\ ContentView.swift,\ LaojiaBridgeApp.swift /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge/BridgeConfig.swift /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge/ContentView.swift /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge/LaojiaBridgeApp.swift (in target 'LaojiaBridge' from project 'LaojiaBridge')
 
 CompileSwift normal arm64 (in target 'LaojiaBridge' from project 'LaojiaBridge')
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
     
-
-SwiftDriver\ Compilation LaojiaBridge normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LaojiaBridge' from project 'LaojiaBridge')
-    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
-    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LaojiaBridge -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-generated-files.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-own-target-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge-project-headers.hmap -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge-Swift.h -working-directory /Users/runner/work/cloudflare-ip/cloudflare-ip/ios -no-emit-module-separately-wmo
 
 SwiftDriverJobDiscovery normal arm64 Compiling BridgeConfig.swift, ContentView.swift, LaojiaBridgeApp.swift (in target 'LaojiaBridge' from project 'LaojiaBridge')
 
@@ -256,23 +256,128 @@ Copy /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Rel
 
 Ld /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge normal (in target 'LaojiaBridge' from project 'LaojiaBridge')
     cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
-    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -FFrameworks -filelist /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.swiftmodule -framework Bridge -o /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge
-ld: warning: Could not parse or use implicit file '/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SwiftUICore.framework/SwiftUICore.tbd': cannot link directly with 'SwiftUICore' because product being built is not an allowed client of it
-Undefined symbols for architecture arm64:
-  "_res_9_nclose", referenced from:
-      _runtime.text in Bridge[arm64][2](go.o)
-  "_res_9_ninit", referenced from:
-      _runtime.text in Bridge[arm64][2](go.o)
-  "_res_9_nsearch", referenced from:
-      _runtime.text in Bridge[arm64][2](go.o)
-ld: symbol(s) not found for architecture arm64
-clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -F/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos -FFrameworks -filelist /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.swiftmodule -lresolv -framework Bridge -o /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge
+
+Copy /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks/Bridge.framework /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/Frameworks/Bridge.xcframework/ios-arm64/Bridge.framework (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -bitcode-strip all -bitcode-strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip -resolve-src-symlinks -remove-static-executable /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/Frameworks/Bridge.xcframework/ios-arm64/Bridge.framework /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks
+note: Injecting stub binary into codeless framework (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null -target arm64-apple-ios16.0 -o /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/swbuild.tmp.INUrignq/Data.noindex/arm64-apple.o
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -dynamiclib -Xlinker -adhoc_codesign -target arm64-apple-ios16.0 -o /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/swbuild.tmp.INUrignq/Data.noindex/arm64-apple /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/swbuild.tmp.INUrignq/Data.noindex/arm64-apple.o
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create -output /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks/Bridge.framework/Bridge /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/swbuild.tmp.INUrignq/Data.noindex/arm64-apple
+
+ProcessInfoPlistFile /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Info.plist /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge/Info.plist (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-infoPlistUtility /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/LaojiaBridge/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -scanforprivacyfile /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks/Bridge.framework -requiredArchitecture arm64 -o /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name LaojiaBridge --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.pangge.laojiabridge --output /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge --dependency-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge_dependency_info.dat --stringsdata-file /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.SwiftFileList --metadata-file-list /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/Objects-normal/arm64/LaojiaBridge.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-20 21:24:20.839 appintentsmetadataprocessor[4690:22353] Starting appintentsmetadataprocessor export
+2026-12-20 21:24:20.845 appintentsmetadataprocessor[4690:22353] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge --scan-folder /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks --scan-folder /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/PlugIns --scan-folder /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/SystemExtensions --scan-folder /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Extensions --platform iphoneos --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app.dSYM /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge -o /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app.dSYM
+
+AppIntentsSSUTraining (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Info.plist --temp-dir-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/ssu --bundle-id com.pangge.laojiabridge --product-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app --extracted-metadata-path /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/Metadata.appintents --metadata-file-list /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Intermediates.noindex/LaojiaBridge.build/Release-iphoneos/LaojiaBridge.build/LaojiaBridge.DependencyMetadataFileList --archive-ssu-assets
+2026-12-20 21:24:20.886 appintentsnltrainingprocessor[4692:22355] Parsing options for appintentsnltrainingprocessor
+2026-12-20 21:24:20.889 appintentsnltrainingprocessor[4692:22355] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app
+
+Validate /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    builtin-validationUtility /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app (in target 'LaojiaBridge' from project 'LaojiaBridge')
+    cd /Users/runner/work/cloudflare-ip/cloudflare-ip/ios
+    /usr/bin/touch -c /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app
 
 note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'LaojiaBridge' from project 'LaojiaBridge')
-** BUILD FAILED **
+** BUILD SUCCEEDED **
 
-
-The following build commands failed:
-	Ld /Users/runner/work/cloudflare-ip/cloudflare-ip/ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge normal (in target 'LaojiaBridge' from project 'LaojiaBridge')
-	Building project LaojiaBridge with scheme LaojiaBridge and configuration Release
-(2 failures)
+APP=ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app
+ios/build/Build/Products/Release-iphoneos/LaojiaBridge.app/LaojiaBridge: Mach-O 64-bit executable arm64
+total 33088
+drwxr-xr-x  7 runner  staff       224 Dec 20 21:24 .
+drwxr-xr-x@ 6 runner  staff       192 Dec 20 21:24 ..
+-rw-r--r--  1 runner  staff       279 Dec 20 21:24 bridge-config.json
+drwxr-xr-x  3 runner  staff        96 Dec 20 21:24 Frameworks
+-rw-r--r--  1 runner  staff       978 Dec 20 21:24 Info.plist
+-rwxr-xr-x  1 runner  staff  16928384 Dec 20 21:24 LaojiaBridge
+-rw-r--r--  1 runner  staff         8 Dec 20 21:24 PkgInfo
+--- Info.plist ---
+{
+  "BuildMachineOSBuild" => "24H241"
+  "CFBundleDisplayName" => "老家电视转发"
+  "CFBundleIdentifier" => "com.pangge.laojiabridge"
+  "CFBundleName" => "LaojiaBridge"
+  "CFBundleShortVersionString" => "1.0.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneOS"
+  ]
+  "CFBundleVersion" => "1"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "22F76"
+  "DTPlatformName" => "iphoneos"
+  "DTPlatformVersion" => "18.5"
+  "DTSDKBuild" => "22F76"
+  "DTSDKName" => "iphoneos18.5"
+  "DTXcode" => "1640"
+  "DTXcodeBuild" => "16F6"
+  "LSRequiresIPhoneOS" => 1
+  "MinimumOSVersion" => "16.0"
+  "NSLocalNetworkUsageDescription" => "需要连接同一局域网里的电视，把电视调试端口转发给助手远程操作"
+  "UIApplicationSceneManifest" => {
+    "UIApplicationSupportsMultipleScenes" => 0
+  }
+  "UIDeviceFamily" => [
+    0 => 1
+  ]
+  "UILaunchStoryboardName" => ""
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+  ]
+}
+--- bridge-config.json（应为占位）---
+{"nas":{"name":"NAS直连","remotePort":15555,"serverAddr":"nas.yuanqiao.xyz","serverPort":17000,"token":"PLACEHOLDER_INJECT_AFTER_BUILD"},"osaka":{"name":"大阪跳板","remotePort":15555,"serverAddr":"64.110.113.10","serverPort":17000,"token":"PLACEHOLDER_INJECT_AFTER_BUILD"}}
+  adding: Payload/ (stored 0%)
+  adding: Payload/LaojiaBridge.app/ (stored 0%)
+  adding: Payload/LaojiaBridge.app/LaojiaBridge (deflated 64%)
+  adding: Payload/LaojiaBridge.app/bridge-config.json (deflated 42%)
+  adding: Payload/LaojiaBridge.app/Frameworks/ (stored 0%)
+  adding: Payload/LaojiaBridge.app/Frameworks/Bridge.framework/ (stored 0%)
+  adding: Payload/LaojiaBridge.app/Frameworks/Bridge.framework/Bridge (deflated 98%)
+  adding: Payload/LaojiaBridge.app/Frameworks/Bridge.framework/Info.plist (deflated 51%)
+  adding: Payload/LaojiaBridge.app/Info.plist (deflated 26%)
+  adding: Payload/LaojiaBridge.app/PkgInfo (deflated 38%)
+Archive:  LaojiaBridge-unsigned.ipa
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  12-20-2026 21:24   Payload/
+        0  12-20-2026 21:24   Payload/LaojiaBridge.app/
+ 16928384  12-20-2026 21:24   Payload/LaojiaBridge.app/LaojiaBridge
+      279  12-20-2026 21:24   Payload/LaojiaBridge.app/bridge-config.json
+        0  12-20-2026 21:24   Payload/LaojiaBridge.app/Frameworks/
+        0  12-20-2026 21:24   Payload/LaojiaBridge.app/Frameworks/Bridge.framework/
+    33128  12-20-2026 21:24   Payload/LaojiaBridge.app/Frameworks/Bridge.framework/Bridge
+      553  12-20-2026 21:24   Payload/LaojiaBridge.app/Frameworks/Bridge.framework/Info.plist
+      978  12-20-2026 21:24   Payload/LaojiaBridge.app/Info.plist
+        8  12-20-2026 21:24   Payload/LaojiaBridge.app/PkgInfo
+---------                     -------
+ 16963330                     10 files
+-rw-r--r--  1 runner  staff  6024691 Dec 20 21:24 LaojiaBridge-unsigned.ipa
+1f13d4194353cd65d3e500f59270dc38393bcd35ea43360f9d3829f7395aeb4b  LaojiaBridge-unsigned.ipa
