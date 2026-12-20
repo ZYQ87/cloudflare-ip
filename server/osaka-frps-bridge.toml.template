@@ -1,0 +1,23 @@
+# 大阪跳板专用 frps（第二个实例，与现有 7000 实例完全隔离，不动现有配置）
+# 部署位置建议：/etc/frp/frps-bridge.toml，权限 600
+# __BRIDGE_TOKEN__ 由主助手生成专用 token 后替换，不要复用现有 frps 的 token
+
+bindAddr = "0.0.0.0"
+bindPort = 17000
+
+# 关键安全项：转发端口只绑本机回环，ADB 不对公网裸奔。
+# 助手 SSH 进大阪后连 127.0.0.1:15555 操作电视。
+proxyBindAddr = "127.0.0.1"
+
+# 只允许开 15555 一个转发端口，每个客户端最多 1 个
+allowPorts = [{ start = 15555, end = 15555 }]
+maxPortsPerClient = 1
+
+[auth]
+method = "token"
+token = "__BRIDGE_TOKEN__"
+
+[log]
+to = "/var/log/frps-bridge.log"
+level = "info"
+maxDays = 7
