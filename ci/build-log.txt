@@ -1,12 +1,19 @@
 go version go1.27.5 darwin/arm64
 Xcode 16.4
 Build version 16F6
+go: downloading golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
+go: downloading golang.org/x/tools v0.54.0
 go: downloading github.com/fatedier/frp v0.65.0
-go: downloading github.com/samber/lo v1.47.0
-go: downloading github.com/stretchr/testify v1.10.0
+go: downloading golang.org/x/tools/go/packages/packagestest v0.1.1-deprecated
+go: downloading golang.org/x/sync v0.25.0
+go: downloading github.com/google/go-cmp v0.7.0
 go: downloading github.com/fatedier/golib v0.5.1
 go: downloading github.com/hashicorp/yamux v0.1.1
 go: downloading github.com/quic-go/quic-go v0.53.0
+go: downloading github.com/samber/lo v1.47.0
+go: downloading github.com/stretchr/testify v1.10.0
+go: downloading golang.org/x/tools/go/expect v0.1.1-deprecated
+go: downloading golang.org/x/mod v0.44.0
 go: downloading golang.org/x/time v0.5.0
 go: downloading github.com/coreos/go-oidc/v3 v3.14.1
 go: downloading golang.org/x/oauth2 v0.28.0
@@ -18,21 +25,19 @@ go: downloading k8s.io/apimachinery v0.28.8
 go: downloading github.com/gorilla/mux v1.8.1
 go: downloading github.com/pires/go-proxyproto v0.7.0
 go: downloading github.com/xtaci/kcp-go/v5 v5.6.13
-go: downloading golang.org/x/net v0.39.0
+go: downloading golang.org/x/net v0.65.0
 go: downloading github.com/songgao/water v0.0.0-20200317203138-2b4b6d7c09d8
 go: downloading github.com/vishvananda/netlink v1.3.0
 go: downloading golang.zx2c4.com/wireguard v0.0.0-20231211153847-12269c276173
-go: downloading golang.org/x/text v0.24.0
 go: downloading golang.org/x/crypto v0.37.0
 go: downloading github.com/Azure/go-ntlmssp v0.0.0-20221128193559-754e69321358
+go: downloading golang.org/x/text v0.24.0
+go: downloading go.uber.org/mock v0.5.0
+go: downloading golang.org/x/sys v0.51.0
 go: downloading github.com/pion/stun/v2 v2.0.0
-go: downloading golang.org/x/sync v0.13.0
 go: downloading github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5
 go: downloading github.com/golang/snappy v0.0.4
-go: downloading go.uber.org/mock v0.5.0
-go: downloading golang.org/x/sys v0.32.0
 go: downloading github.com/go-jose/go-jose/v4 v4.0.5
-go: downloading github.com/google/go-cmp v0.7.0
 go: downloading github.com/inconshreveable/mousetrap v1.1.0
 go: downloading sigs.k8s.io/yaml v1.3.0
 go: downloading k8s.io/utils v0.0.0-20230406110748-d93618cff8a2
@@ -41,20 +46,20 @@ go: downloading github.com/pkg/errors v0.9.1
 go: downloading github.com/templexxx/xorsimd v0.4.3
 go: downloading github.com/tjfoc/gmsm v1.4.1
 go: downloading github.com/vishvananda/netns v0.0.4
-go: downloading golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2
 go: downloading github.com/davecgh/go-spew v1.1.1
 go: downloading github.com/pmezard/go-difflib v1.0.0
-go: downloading golang.org/x/tools v0.31.0
+go: downloading golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2
 go: downloading github.com/pion/dtls/v2 v2.2.7
 go: downloading github.com/pion/transport/v3 v3.0.1
-go: downloading golang.org/x/mod v0.24.0
 go: downloading sigs.k8s.io/json v0.0.0-20221116044647-bc3834ca7abd
 go: downloading gopkg.in/yaml.v2 v2.4.0
-go: downloading github.com/klauspost/cpuid/v2 v2.2.6
 go: downloading github.com/templexxx/cpu v0.1.1
+go: downloading github.com/klauspost/cpuid/v2 v2.2.6
 go: downloading gopkg.in/yaml.v3 v3.0.1
 go: downloading github.com/pion/logging v0.2.2
 go: downloading github.com/pion/transport/v2 v2.2.1
+go: downloading golang.org/x/crypto v0.61.0
+go: downloading golang.org/x/text v0.45.0
 go: downloading github.com/xtaci/lossyconn v0.0.0-20200209145036-adba10fffc37
 go: downloading gvisor.dev/gvisor v0.0.0-20230927004350-cbd86285d259
 go: downloading gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
@@ -64,17 +69,9 @@ go: downloading github.com/google/btree v1.0.1
 go: finding module for package github.com/kr/text
 go: downloading github.com/kr/text v0.2.0
 go: found github.com/kr/text in github.com/kr/text v0.2.0
-go: downloading golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
-go: downloading golang.org/x/mod v0.44.0
-go: downloading golang.org/x/sync v0.25.0
-go: downloading golang.org/x/tools v0.54.0
-gomobile bind requires golang.org/x/mobile in the current module, but it is not in the module dependency graph.
+gomobile: ios/arm64: go build -buildmode=c-archive -o /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/gomobile-work-1117125322/Bridge-ios-arm64.a ./gobind failed: exit status 1
+# laojia/bridge/bridge
+/Users/runner/work/cloudflare-ip/cloudflare-ip/bridge/bridge.go:85:2: not enough arguments in call to proxyCfg.Complete
+	have ()
+	want (string)
 
-Add it with:
-
-	go get -tool golang.org/x/mobile/cmd/gobind
-
-This records a tool directive in go.mod so subsequent go mod tidy runs keep
-the dependency. See https://go.dev/doc/modules/managing-dependencies#tools
-for details and https://go.dev/issue/77183 for background.
-gomobile: missing golang.org/x/mobile dependency
