@@ -1,0 +1,104 @@
+name: 编译未签名 IPA
+
+# push 到 main 自动编译，也可手动触发。仓库里只有占位配置，
+# 真实 token 编好后本地注入 IPA，不要把真实 token 写进仓库。
+# Muse 的 GitHub 连接器读不到 Actions 日志/artifact 状态，
+# 所以最后一步把编译状态和日志尾部回写到 ci/ 目录（[skip ci] 防循环触发），
+# 助手读 ci/ci-status.txt 和 ci/build-log.txt 判断成败、修报错。
+on:
+  push:
+    branches: [laojia-bridge-build]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-ipa
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+
+      - name: 编 frp 桥接框架（gomobile）
+        run: |
+          set -o pipefail
+          {
+            go version
+            xcodebuild -version
+            go mod tidy
+            go install golang.org/x/mobile/cmd/gomobile@latest
+            export PATH="$PATH:$(go env GOPATH)/bin"
+            gomobile init
+            mkdir -p ios/Frameworks
+            gomobile bind -target=ios -o ios/Frameworks/Bridge.xcframework ./bridge
+            ls -la ios/Frameworks/Bridge.xcframework
+          } 2>&1 | tee -a build.log
+
+      - name: 生成 Xcode 工程并编译（不签名）
+        run: |
+          set -o pipefail
+          {
+            brew install xcodegen
+            cd ios && xcodegen generate && cd ..
+            xcodebuild -project ios/LaojiaBridge.xcodeproj -scheme LaojiaBridge \
+              -configuration Release -sdk iphoneos \
+              -derivedDataPath ios/build \
+              CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          } 2>&1 | tee -a build.log
+
+      - name: 打包未签名 IPA 并验包结构
+        run: |
+          set -o pipefail
+          {
+            APP=$(find ios/build -name "LaojiaBridge.app" -type d | head -1)
+            echo "APP=$APP"
+            test -n "$APP"
+            file "$APP/LaojiaBridge"
+            ls -la "$APP"
+            echo "--- Info.plist ---"
+            plutil -p "$APP/Info.plist"
+            echo "--- bridge-config.json（应为占位）---"
+            cat "$APP/bridge-config.json"
+            echo
+            rm -rf Payload
+            mkdir -p Payload
+            cp -R "$APP" Payload/
+            zip -r LaojiaBridge-unsigned.ipa Payload
+            unzip -l LaojiaBridge-unsigned.ipa | head -40
+            ls -la LaojiaBridge-unsigned.ipa
+            shasum -a 256 LaojiaBridge-unsigned.ipa
+          } 2>&1 | tee -a build.log
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LaojiaBridge-unsigned
+          path: LaojiaBridge-unsigned.ipa
+
+      - name: 回写 CI 状态和日志到仓库
+        if: always()
+        run: |
+          mkdir -p ci
+          {
+            echo "run_id=${{ github.run_id }}"
+            echo "run_number=${{ github.run_number }}"
+            echo "sha=${{ github.sha }}"
+            echo "job_status=${{ job.status }}"
+            date -u +"time_utc=%Y-%m-%dT%H:%M:%SZ"
+            ls -la LaojiaBridge-unsigned.ipa 2>/dev/null || echo "no ipa produced"
+            shasum -a 256 LaojiaBridge-unsigned.ipa 2>/dev/null || true
+          } > ci/ci-status.txt
+          tail -c 150000 build.log > ci/build-log.txt 2>/dev/null || echo "no build.log" > ci/build-log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci/ci-status.txt ci/build-log.txt
+          git commit -m "ci: 回写编译状态与日志 [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin "${{ github.ref_name }}" || true
+          git push origin "HEAD:${{ github.ref_name }}"
