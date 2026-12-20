@@ -1,0 +1,24 @@
+# NAS 直连专用 frps（家里 NAS 目前没有 frps，这是新装的一个）
+# 部署位置建议：/vol1/1000/蛋蛋/frp-bridge/frps.toml，权限 600
+# 二进制放同目录 frps（v0.65.0 linux_amd64，与客户端同版本）
+# __BRIDGE_TOKEN__ 与大阪实例用同一个专用 token，手机端只注入一份配置
+
+# 双栈监听：手机经 nas.yuanqiao.xyz 的 IPv6 地址连进来
+bindAddr = "::"
+bindPort = 17000
+
+# 关键安全项：转发端口只绑 NAS 本机回环，ADB 不对公网裸奔。
+# 助手 SSH 进 NAS 后连 127.0.0.1:15555 操作电视。
+proxyBindAddr = "127.0.0.1"
+
+allowPorts = [{ start = 15555, end = 15555 }]
+maxPortsPerClient = 1
+
+[auth]
+method = "token"
+token = "__BRIDGE_TOKEN__"
+
+[log]
+to = "/vol1/1000/蛋蛋/frp-bridge/frps.log"
+level = "info"
+maxDays = 7
