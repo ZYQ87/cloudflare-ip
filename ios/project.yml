@@ -22,3 +22,5 @@ targets:
         # 未签名 IPA：胖哥用自己的证书自签，CI 不签名
         CODE_SIGNING_ALLOWED: "NO"
         CODE_SIGNING_REQUIRED: "NO"
+        # Go 运行时 DNS 解析需要 libresolv，否则链接报 _res_9_* 未定义
+        OTHER_LDFLAGS: "$(inherited) -lresolv"
