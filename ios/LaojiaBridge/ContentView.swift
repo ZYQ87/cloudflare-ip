@@ -135,18 +135,20 @@ struct ContentView: View {
         probe(host: ip, port: port, label: "电视 ADB")
         probe(host: route.serverAddr, port: route.serverPort, label: route.name)
 
-        do {
-            try BridgeStart(route.serverAddr, Int64(route.serverPort), route.token,
-                            ip, Int64(port), Int64(route.remotePort), logFilePath())
-            running = true
-            statusText = "转发中（\(route.name)），等日志出现 proxy added 就是通了"
-            UIApplication.shared.isIdleTimerDisabled = true // 防锁屏断转发
-            appendLog("已启动，正在连\(route.name)…")
-            startLogPolling()
-        } catch {
-            appendLog("⚠️ 启动失败：\(error.localizedDescription)")
+        // gomobile 生成的 BridgeStart 带 NSError 出参（第 8 个参数）
+        var startError: NSError?
+        BridgeStart(route.serverAddr, Int64(route.serverPort), route.token,
+                    ip, Int64(port), Int64(route.remotePort), logFilePath(), &startError)
+        if let startError {
+            appendLog("⚠️ 启动失败：\(startError.localizedDescription)")
             statusText = "启动失败"
+            return
         }
+        running = true
+        statusText = "转发中（\(route.name)），等日志出现 proxy added 就是通了"
+        UIApplication.shared.isIdleTimerDisabled = true // 防锁屏断转发
+        appendLog("已启动，正在连\(route.name)…")
+        startLogPolling()
     }
 
     private func stop() {
