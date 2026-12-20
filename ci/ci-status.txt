@@ -1,6 +1,6 @@
-run_id=50638960926
-run_number=3
-sha=72a9bc2e7db490116f09022c433e41a5c45f6630
+run_id=50642179547
+run_number=4
+sha=78f404854aeaf2069aeb0bbdda22e55e369e3682
 job_status=failure
-time_utc=2026-12-20T14:43:51Z
+time_utc=2026-12-20T15:15:20Z
 no ipa produced
