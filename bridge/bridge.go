@@ -82,7 +82,7 @@ func Start(serverAddr string, serverPort int64, token string, tvIP string, tvPor
 	}
 	// 传输加密：即使走公网中转，ADB 流量也不裸奔
 	proxyCfg.Transport.UseEncryption = true
-	proxyCfg.Complete()
+	proxyCfg.Complete("")
 
 	s, err := client.NewService(client.ServiceOptions{
 		Common:    common,
