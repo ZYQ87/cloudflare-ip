@@ -9,6 +9,9 @@ targets:
     platform: iOS
     sources:
       - path: LaojiaBridge
+    preBuildScripts:
+      - name: 生成App图标
+        script: python3 "$SRCROOT/make-icon.py"
     dependencies:
       # gomobile bind 生成的 frp 客户端框架，CI 里先编好再生成工程
       - framework: Frameworks/Bridge.xcframework
@@ -18,6 +21,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.pangge.laojiabridge
         INFOPLIST_FILE: LaojiaBridge/Info.plist
         SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
         # 未签名 IPA：胖哥用自己的证书自签，CI 不签名
         CODE_SIGNING_ALLOWED: "NO"
