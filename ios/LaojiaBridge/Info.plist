@@ -2,8 +2,14 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
 	<key>CFBundleDisplayName</key>
-	<string>老家电视转发</string>
+	<string>局域网桥</string>
 	<key>CFBundleName</key>
 	<string>LaojiaBridge</string>
 	<key>CFBundleIdentifier</key>
@@ -25,8 +31,8 @@
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
 	</array>
-	<!-- 连局域网电视必须声明，否则 iOS 不弹本地网络授权、连接被系统拦 -->
+	<!-- 连局域网设备必须声明，否则 iOS 不弹本地网络授权、连接被系统拦 -->
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>需要连接同一局域网里的电视，把电视调试端口转发给助手远程操作</string>
+	<string>需要连接同一局域网里的设备，把设备调试端口转发给助手远程操作</string>
 </dict>
 </plist>

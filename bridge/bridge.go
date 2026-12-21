@@ -1,10 +1,10 @@
 // Package bridge 把开源 frp 客户端（Apache-2.0，锁定 v0.65.0，与大阪现有
 // frps 同版本）封装成 gomobile 可绑定的极简接口，供 iOS 壳 App 调用。
 //
-// 安全模型：手机只做 frpc，把电视 ADB 端口转发到跳板机 frps 的
+// 安全模型：手机只做 frpc，把设备 ADB 端口转发到跳板机 frps 的
 // remotePort；跳板机 frps 配置 proxyBindAddr = "127.0.0.1"，转发端口
 // 只绑跳板机本机回环，公网扫不到 ADB。助手 SSH 进跳板机后连
-// 127.0.0.1:remotePort 操作电视。
+// 127.0.0.1:remotePort 操作设备。
 package bridge
 
 import (
@@ -45,7 +45,7 @@ func Start(serverAddr string, serverPort int64, token string, tvIP string, tvPor
 		return errors.New("服务器配置未注入（地址或密钥为空）")
 	}
 	if net.ParseIP(tvIP) == nil {
-		return fmt.Errorf("电视 IP 不合法：%s", tvIP)
+		return fmt.Errorf("设备 IP 不合法：%s", tvIP)
 	}
 	if serverPort < 1 || serverPort > 65535 || tvPort < 1 || tvPort > 65535 || remotePort < 1 || remotePort > 65535 {
 		return errors.New("端口不合法")
@@ -65,7 +65,7 @@ func Start(serverAddr string, serverPort int64, token string, tvIP string, tvPor
 	common.Log.To = logPath
 	common.Log.Level = "info"
 	common.Transport.DialServerTimeout = 10
-	// 心跳保活：老家网络抖动时尽快发现断线并重连
+	// 心跳保活：局域网抖动时尽快发现断线并重连
 	common.Transport.HeartbeatInterval = 20
 	common.Transport.HeartbeatTimeout = 60
 

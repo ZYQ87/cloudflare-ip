@@ -2,7 +2,7 @@ import SwiftUI
 import Network
 import Bridge
 
-/// 老家电视转发：纯简体中文、大按钮、日志可读。
+/// 局域网桥：纯简体中文、大按钮、日志可读。
 /// 双路切换：大阪跳板（保底）/ NAS直连（IPv6 通时快），默认大阪。
 struct ContentView: View {
     @AppStorage("tvIP") private var tvIP: String = ""
@@ -24,9 +24,9 @@ struct ContentView: View {
     var body: some View {
         NavigationView {
             Form {
-                Section(header: Text("电视")) {
+                Section(header: Text("设备")) {
                     HStack {
-                        Text("电视 IP")
+                        Text("设备 IP")
                         TextField("例如 192.168.1.50", text: $tvIP)
                             .keyboardType(.decimalPad)
                             .multilineTextAlignment(.trailing)
@@ -39,7 +39,7 @@ struct ContentView: View {
                             .multilineTextAlignment(.trailing)
                             .disabled(running)
                     }
-                    Text("电视连家里 WiFi 或手机热点都行，填电视设置里看到的 IP。电视要先打开 ADB 调试。")
+                    Text("电视、盒子、手机等局域网设备都行，和手机连同一 WiFi 或手机热点，填设备设置里看到的 IP。设备要先打开 ADB 调试。")
                         .font(.footnote)
                         .foregroundColor(.secondary)
                 }
@@ -92,7 +92,7 @@ struct ContentView: View {
                     }
                 }
             }
-            .navigationTitle("老家电视转发")
+            .navigationTitle("局域网桥")
             .onAppear(perform: onAppear)
         }
         .navigationViewStyle(.stack)
@@ -115,7 +115,7 @@ struct ContentView: View {
     private func start() {
         let ip = tvIP.trimmingCharacters(in: .whitespaces)
         guard !ip.isEmpty else {
-            appendLog("⚠️ 先填电视 IP")
+            appendLog("⚠️ 先填设备 IP")
             return
         }
         guard let port = Int(tvPortText), (1...65535).contains(port) else {
@@ -131,8 +131,8 @@ struct ContentView: View {
             return
         }
 
-        appendLog("线路：\(route.name)，目标电视 \(ip):\(port)")
-        probe(host: ip, port: port, label: "电视 ADB")
+        appendLog("线路：\(route.name)，目标设备 \(ip):\(port)")
+        probe(host: ip, port: port, label: "设备 ADB")
         probe(host: route.serverAddr, port: route.serverPort, label: route.name)
 
         // gomobile 生成的 BridgeStart 带 NSError 出参（第 8 个参数）
@@ -212,7 +212,7 @@ struct ContentView: View {
                     logLines.append(line)
                 }
                 if tail.contains(where: { $0.contains("proxy added") || $0.contains("start proxy success") }) {
-                    statusText = "✅ 已通，蛋蛋可以连电视了（别锁屏）"
+                    statusText = "✅ 已通，蛋蛋可以连设备了（别锁屏）"
                 }
                 let err = BridgeLastError()
                 if !err.isEmpty {
