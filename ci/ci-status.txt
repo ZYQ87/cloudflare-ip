@@ -1,7 +1,7 @@
-run_id=50719187740
-run_number=7
-sha=9716869fb53f99b9eef7262b8d786dd5c3f770a7
+run_id=50720051053
+run_number=8
+sha=0ecaabbbd33f050ffbf85a1146866b809c3ef201
 job_status=success
-time_utc=2026-12-21T03:10:57Z
--rw-r--r--  1 runner  staff  6024816 Dec 21 03:10 LaojiaBridge-unsigned.ipa
-2a47cbf9ae7ae76aaac7f58fcbf8f5418ec3e92aec3b40c01c93e7ae2556f89d  LaojiaBridge-unsigned.ipa
+time_utc=2026-12-21T03:17:53Z
+-rw-r--r--  1 runner  staff  6025988 Dec 21 03:17 LaojiaBridge-unsigned.ipa
+94186f873cd693d1f3b7249a3a2f7352864f36529cd0fbc06a22038fc10052c3  LaojiaBridge-unsigned.ipa
